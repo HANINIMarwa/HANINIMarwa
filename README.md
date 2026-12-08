@@ -1,76 +1,57 @@
-# Marwa HANINI
+<h1 align="center">Hey there! 👋</h1>
 
-**Big Data Engineering student (3rd year) · Data Science · Machine Learning · Data Engineering**
-EIDIA, Université Euromed de Fès, Morocco
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" width="180" alt="Animated illustration of a developer at a laptop" />
+</p>
 
-Looking for a **4–6 month end-of-studies internship (PFE) from February 2027** as a Data Scientist, ML Engineer or Data Engineer.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marwa%20Hanini-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/marwa-hanini-9421663b5)
-[![GitHub](https://img.shields.io/badge/GitHub-HANINIMarwa-181717?style=flat&logo=github&logoColor=white)](https://github.com/HANINIMarwa)
-[![Email](https://img.shields.io/badge/Email-marwahanini119%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:marwahanini119@gmail.com)
+<h2 align="center">I'm Marwa Hanini</h2>
+<p align="center"><b>Big Data Engineering student · Data Science & ML 📊</b></p>
 
 ---
 
-## About me
+### About me
+3rd-year **Big Data Engineering** student at **EIDIA, Université Euromed de Fès**.
+I'm looking for a **4–6 month PFE internship in Morocco starting February 2027** as a
+Data Scientist, ML Engineer, Data Engineer or AI Engineer.
 
-I build data products end to end: from ingestion and ETL pipelines to machine learning models and the dashboards that make results usable.
-My focus areas are **predictive modeling**, **data pipelines** and **applied AI (NLP / RAG)**.
+### Tech stack
+**Languages**<br>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
----
+**ML / AI**<br>
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-## Technical skills
+**Data Engineering**<br>
+![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
+![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=for-the-badge)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge)
 
-| Area | Tools |
-|---|---|
-| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white) |
-| **ML / Data Science** | ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white) ![pandas](https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white) |
-| **Data Engineering** | ![Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white) ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat&logo=dbt&logoColor=white) ![Spark](https://img.shields.io/badge/Spark-E25A1C?style=flat&logo=apachespark&logoColor=white) ![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat&logo=apachekafka&logoColor=white) |
-| **Databases & Cloud** | ![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat&logo=snowflake&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat&logo=neo4j&logoColor=white) ![AWS S3](https://img.shields.io/badge/AWS%20S3-569A31?style=flat&logo=amazons3&logoColor=white) |
-| **BI & Tooling** | ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) |
+**Cloud & DevOps**<br>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![S3](https://img.shields.io/badge/S3%20%28object%20storage%29-569A31?style=for-the-badge)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
-**Methods:** supervised learning, time-series forecasting, classification, statistical testing, ETL / ELT, data modeling, KPI dashboards, RAG.
+### Featured projects
+- **[StreamPulse](https://github.com/HANINIMarwa/streampulse)** — ELT pipeline: PostgreSQL → S3 data lake → Snowflake → dbt, orchestrated by Airflow, with a Power BI dashboard.
+- **[Anticipatory Solar Irradiance Forecasting](https://github.com/HANINIMarwa/Anticipatory-Solar-Irradiance-Forecasting)** — hourly solar irradiance forecasts for 5 cities, plus a model that flags hours where the forecast is likely to fail.
+- **Klaro** <!-- TODO: repo link? --> — media & information literacy app built at the UNESCO Global Youth Hackathon 2026.
+- **Multilingual RAG chatbot** <!-- TODO: repo link, or keep unlinked if the code belongs to OUDAD --> — retrieval-augmented chatbot answering in several languages (OUDAD).
 
----
-
-## Professional experience
-
-<!-- TODO: add exact dates and job titles from the CV for each internship -->
-
-**Maroc Telecom** · Internship
-- Churn prediction model for customer retention
-- Billing process automation
-- KPI dashboards for business monitoring
-
-**CMRPI** · Internship
-- ETL pipeline for cybersecurity threat-intelligence data (Observatoire des cybermenaces)
-
-**OUDAD** · Internship
-- Multilingual chatbot based on Retrieval-Augmented Generation (RAG)
-
----
-
-## Featured projects
-
-| Project | What it does | Stack |
-|---|---|---|
-| [**Anticipatory Solar Irradiance Forecasting**](https://github.com/HANINIMarwa/Anticipatory-Solar-Irradiance-Forecasting) | Hourly solar irradiance (GHI) forecasting for 5 Saudi cities, plus a meta-model that flags hours where the forecast is likely to fail | Python, scikit-learn, LightGBM, pandas |
-| **StreamPulse** <!-- TODO: add repo link when published --> | Batch data pipeline from object storage to a warehouse, with transformations and a BI layer | Airflow, AWS S3, Snowflake, dbt, Power BI |
-| [**NYC Taxi Data Pipeline & Fare Prediction**](https://github.com/HANINIMarwa/Taxi_TYC) | Web app to upload trip data, run ingest → clean → aggregate → plot steps, and predict fares | FastAPI, pandas, scikit-learn, React |
-| [**Stock Comparison with Mann-Whitney U**](https://github.com/HANINIMarwa/projet_bda) | Statistical API comparing two stocks with a non-parametric test, shown in a dashboard | Flask, Next.js, Yahoo Finance API |
-| [**Diabetes Food Classifier**](https://github.com/HANINIMarwa/Diabetes_food_app) | CNN that classifies food photos as suitable or not for people with diabetes, served in a web app | PyTorch, Flask |
-
-**Hackathon:** *Klaro*, media and information literacy app, UNESCO Global Youth Hackathon 2026.
+### Experience
+- **Maroc Telecom**: churn prediction, billing automation, KPI dashboards
+- **CMRPI**: ETL pipeline for cybersecurity threat-intelligence data
+- **OUDAD**: multilingual RAG chatbot
 
 ---
 
-## Education & certifications
+📫 **marwahanini119@gmail.com**
 
-- **Big Data Engineering, 3rd year** (Data Science & Machine Learning track), EIDIA, Université Euromed de Fès <!-- TODO: years from CV -->
-- **Neo4j Graph Data Science Certification**, Neo4j GraphAcademy (2025)
-<!-- TODO: add any other certifications listed in the CV -->
-
----
-
-## Contact
-
-[LinkedIn](https://linkedin.com/in/marwa-hanini-9421663b5) · [GitHub](https://github.com/HANINIMarwa) · [marwahanini119@gmail.com](mailto:marwahanini119@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/marwa-hanini-9421663b5)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marwahanini119@gmail.com)
