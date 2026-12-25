@@ -4,7 +4,7 @@
   <img src="https://user-images.githubusercontent.com/74038190/221352975-94759904-aa4c-4032-a8ab-b546efb9c478.gif" width="180" alt="Animated illustration of a developer at a laptop" />
 </p>
 
-<h2 align="center">I'm Marwa Hanini</h2>
+<h2 align="center">I'm Marwa HANINI</h2>
 <p align="center"><b>Big Data Engineering student · Data Science & ML 📊</b></p>
 
 ---
