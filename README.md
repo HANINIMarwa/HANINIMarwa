@@ -1,4 +1,4 @@
-# Marwa Hanini
+# Marwa HANINI
 
 Big Data Engineering student at EIDIA, Université Euromed de Fès.
 I build data pipelines and machine learning projects.
