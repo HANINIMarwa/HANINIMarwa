@@ -1,3 +1,12 @@
+<p align="center">
+  <a href="https://haninimarwa.github.io">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/avatar-3d-dark.gif">
+      <img src="./assets/avatar-3d-light.gif" width="100%" alt="Marwa HANINI as a 3D voxel character holding a golden cube, next to a treasure chest on a floating desert island">
+    </picture>
+  </a>
+</p>
+
 # Marwa HANINI
 
 Big Data Engineering student at EIDIA, Université Euromed de Fès.
