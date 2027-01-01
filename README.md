@@ -1,11 +1,9 @@
-<p align="center">
-  <a href="https://haninimarwa.github.io">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/avatar-3d-dark.gif">
-      <img src="./assets/avatar-3d-light.gif" width="100%" alt="Marwa HANINI as a 3D voxel character holding a golden cube, next to a treasure chest on a floating desert island">
-    </picture>
-  </a>
-</p>
+<a href="https://haninimarwa.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/avatar-small-dark.gif">
+    <img align="right" src="./assets/avatar-small-light.gif" width="240" alt="Marwa HANINI as a 3D voxel character holding a golden cube">
+  </picture>
+</a>
 
 # Marwa HANINI
 
@@ -16,7 +14,7 @@ I build data pipelines and machine learning projects.
 
 ### Experience
 
-Maroc Telecom (churn prediction, KPI dashboards) · CMRPI (threat-intelligence ETL) · OUDAD (multilingual RAG chatbot)
+Maroc Telecom (churn prediction) · CMRPI (threat-intelligence ETL) · OUDAD (multilingual RAG chatbot)
 
 ### Tools
 
