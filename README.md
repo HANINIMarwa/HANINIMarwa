@@ -20,6 +20,10 @@ Maroc Telecom (churn prediction) · CMRPI (threat-intelligence ETL) · OUDAD (mu
 
 Python · SQL · Spark · Kafka · Airflow · dbt · Snowflake · Databricks · Power BI · Docker · scikit-learn · PyTorch
 
+### Courses
+
+Introduction to Generative AI, Google Cloud (completion badge, January 2027)
+
 ### Contact
 
 [Portfolio](https://haninimarwa.github.io) · [LinkedIn](https://www.linkedin.com/in/marwa-hanini-9421663b5) · [Email](mailto:marwahanini119@gmail.com)
