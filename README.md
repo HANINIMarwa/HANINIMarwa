@@ -10,7 +10,7 @@
 Big Data Engineering student at EIDIA, Université Euromed de Fès.
 I build data pipelines and machine learning projects.
 
-**Looking for a 4–6 month PFE internship in Morocco from February 2027**, in data engineering, data science, or ML/AI engineering.
+**Looking for a 4–6 month PFE internship from February 2027**, in data engineering, data science.
 
 ### Experience
 
