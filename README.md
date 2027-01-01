@@ -15,4 +15,4 @@ Python · SQL · Spark · Kafka · Airflow · dbt · Snowflake · Databricks · 
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/marwa-hanini-9421663b5) · [Email](mailto:marwahanini119@gmail.com)
+[Portfolio](https://haninimarwa.github.io) · [LinkedIn](https://www.linkedin.com/in/marwa-hanini-9421663b5) · [Email](mailto:marwahanini119@gmail.com)
